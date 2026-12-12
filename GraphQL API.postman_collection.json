@@ -1219,7 +1219,7 @@
   "variable": [
     {
       "key": "base_url",
-      "value": ""
+      "value": "https://team-b-gateway-9sgkes42.uc.gateway.dev"
     },
     {
       "key": "item_id",
